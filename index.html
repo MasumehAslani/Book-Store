@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کلبه کتاب</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm p-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <img class="logo" src="./pics/logo-1.png" alt="logo">
+            <nav>
+                <ul class="nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero"> صفحه اصلی </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#books"> کتاب ها </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#discounts"> تخفیف ها </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#top-authors"> محبوب‌ترین نویسندگان </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#commennt"> نظرات </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Pop-up Button -->
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#loginModal">
+                ثبت نام
+            </button>
+        </div>
+    </header>
+
+
+    <!-- Model Window -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-right">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel"> ورود به حساب کاربری </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="emailInput" class="form-label"> ایمیل </label>
+                            <input type="email" class="form-control" id="emailInput"
+                                placeholder="ایمیل خود را وارد کنید" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="passwordInput" class="form-label"> رمز عبور </label>
+                            <input type="password" class="form-control" id="passwordInput" placeholder="رمز عبور"
+                                required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberCheck">
+                            <label class="form-check-label" for="rememberCheck"> مرا به خاطر بسپار </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100"> ورود </button>
+                    </form>
+                    <div class="text-center mt-3">
+                        <a href="#"> فراموشی رمز عبور؟ </a> | <a href="#"> ثبت نام </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero py-5 bg-light" id="hero">
+        <div class="container d-flex align-items-center">
+            <div class="col-md-6">
+                <h1 class="fw-bold"> مجموعه عظیم <br>
+                    <span class="text-primary"> از بهترین کتاب ها </span>
+                </h1>
+                <p class="text-muted">
+                    کتاب آنلاین متنوع، به شکل کتاب فیزیکی که فقط قابل مطالعه در اینترنت است.
+                </p>
+                <button class="btn btn-primary"> جستجو </button>
+            </div>
+            <div class="col-md-5 text-center">
+                <img src="./pics/pic-0.png" class="img-fluid rounded" alt="کتاب">
+            </div>
+        </div>
+    </section>
+
+    <!-- Books Section -->
+    <section class="books py-5" id="books">
+        <div class="container">
+            <h2 class="mb-5"> مجموعه کتاب کلبه </h2>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="./pics/book.1.jpg" class="card-img-top" alt="HEX">
+                        <div class="card-body">
+                            <h5 class="card-title"> فانتزی </h5>
+                            <p class="card-text"> محبوب ترین ها </p>
+                            <a href="#" class="btn btn-primary w-100"> مشاهده کتاب </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="./pics/book.2.jpg" class="card-img-top" alt="کلاسیک">
+                        <div class="card-body">
+                            <h5 class="card-title"> مذهبی </h5>
+                            <p class="card-text"> داستان های ماندگار </p>
+                            <a href="#" class="btn btn-primary w-100"> مشاهده کتاب </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="./pics/book.5.jpg" class="card-img-top" alt="ترسناک و ماجراجویی">
+                        <div class="card-body">
+                            <h5 class="card-title"> اکشن و ماجراجویی </h5>
+                            <p class="card-text"> بهترین های استفن کینگ </p>
+                            <a href="#" class="btn btn-primary w-100"> مشاهده کتاب </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <img src="./pics/book.6.jpg" class="card-img-top" alt="پرفروش">
+                        <div class="card-body">
+                            <h5 class="card-title"> ترسناک </h5>
+                            <p class="card-text"> پرفروش </p>
+                            <a href="#" class="btn btn-primary w-100"> مشاهده کتاب </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comments Section -->
+    <section class="testimonials py-5 bg-light" id="commennt">
+        <div class="container">
+            <h2 class="mb-5"> مشتریان ما چه می گویند؟  </h2> 
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card p-3 text-center">
+                        <p> بهترین خدمات و تجربه خرید </p>
+                        <h6 class="fw-bold"> رضا حسینی </h6>
+                        <small>  کاربر فروشگاه </small>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 text-center">
+                        <p> خدمات عالی و پشتیبانی سریع </p>
+                        <h6 class="fw-bold"> مریم احمدی </h6>
+                        <small> کاربر فروشگاه </small>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-3 text-center">
+                        <p> تنوع کتاب ها بسیار بالا </p>
+                        <h6 class="fw-bold"> علی رضایی </h6>
+                        <small> کاربر فروشگاه </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discount Section -->
+    <section class="discounts py-5 bg-light" id="discounts">
+        <div class="container">
+            <h2 class="mb-5"> تخفیف های ویژه </h2>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card h-100 border-success">
+                        <img src="./pics/book.3.jpg" class="card-img-top" alt="کتاب تخفیفی ۱">
+                        <div class="card-body">
+                            <h5 class="card-title"> کتاب ۱ </h5>
+                            <p class="card-text text-success"> تخفیف ۳۰٪ </p>
+                            <a href="#" class="btn btn-success w-100"> خرید با تخفیف </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card h-100 border-success">
+                        <img src="./pics/book.4.jpg" class="card-img-top" alt="کتاب تخفیفی ۲">
+                        <div class="card-body">
+                            <h5 class="card-title"> کتاب ۲ </h5>
+                            <p class="card-text text-success"> تخفیف ۲۰٪ </p>
+                            <a href="#" class="btn btn-success w-100"> خرید با تخفیف </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card h-100 border-success">
+                        <img src="./pics/book.7.gif" class="card-img-top" alt="کتاب تخفیفی ۳">
+                        <div class="card-body">
+                            <h5 class="card-title"> کتاب ۳ </h5>
+                            <p class="card-text text-success"> تخفیف ۴۰٪ </p>
+                            <a href="#" class="btn btn-success w-100"> خرید با تخفیف </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card h-100 border-success">
+                        <img src="./pics/book.8.jpg" class="card-img-top" alt="کتاب تخفیفی ۴">
+                        <div class="card-body">
+                            <h5 class="card-title"> کتاب ۴ </h5>
+                            <p class="card-text text-success"> تخفیف ۱۵٪ </p>
+                            <a href="#" class="btn btn-success w-100"> خرید با تخفیف </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slider -->
+    <section class="slider top-authors py-5 bg-light" id="top-authors">
+        <div class="container">
+            <h2 class="mb-5"> محبوب‌ترین نویسندگان </h2>
+            <div id="authorsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- Slide 1 -->
+                    <div class="slider carousel-item active">
+                        <div class="row text-center justify-content-center g-3">
+                            <div class="col-md-3">
+                                <div class="card h-100">
+                                    <img src="./pics/au-2.jpg" class="card-img-top rounded-circle mx-auto mt-3" alt="جی.کی. رولینگ">
+                                    <div class="card-body">
+                                        <h5 class="card-title"> جی.کی. رولینگ </h5>
+                                        <p class="card-text"> جادو و ماجراجویی </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-3">
+                                <div class="card h-100">
+                                    <img src="./pics/au-1.jpg" class="card-img-top rounded-circle mx-auto mt-3" alt="ارنست همینگوی">
+                                    <div class="card-body">
+                                        <h5 class="card-title"> ارنست همینگوی </h5>
+                                        <p class="card-text"> داستان‌های کوتاه کلاسیک </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-3">
+                                <div class="card h-100">
+                                    <img src="./pics/au-0.jpg" class="card-img-top rounded-circle mx-auto mt-3" alt="جین آستن">
+                                    <div class="card-body">
+                                        <h5 class="card-title"> جین آستن </h5>
+                                        <p class="card-text"> رمان‌های عاشقانه و اجتماعی </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row text-center justify-content-center g-3">
+                            <div class="col-md-3">
+                                <div class="card h-100">
+                                    <img src="./pics/au-5.jpg" class="card-img-top rounded-circle mx-auto mt-3" alt="نویسنده ۵">
+                                    <div class="card-body">
+                                        <h5 class="card-title"> هاروکی موراکامی </h5>
+                                        <p class="card-text"> رمان‌های مدرن و فلسفی </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-3">
+                                <div class="card h-100">
+                                    <img src="./pics/au-6.jpg" class="card-img-top rounded-circle mx-auto mt-3" alt="نویسنده ۶">
+                                    <div class="card-body">
+                                        <h5 class="card-title"> ویکتور هوگو </h5>
+                                        <p class="card-text"> ادبیات کلاسیک فرانسوی </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-3">
+                                <div class="card h-100">
+                                    <img src="./pics/au-3.jpg" class="card-img-top rounded-circle mx-auto mt-3" alt="نویسنده ۷">
+                                    <div class="card-body">
+                                        <h5 class="card-title"> مارگارت اتوود </h5>
+                                        <p class="card-text"> رمان‌های مدرن و اجتماعی </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Button -->
+                <button class="custom-btn carousel-control-prev" type="button" data-bs-target="#authorsCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true" style="filter: invert(1);"></span>
+                    <span class="visually-hidden"> قبلی </span>
+                </button>
+                <button class="custom-btn carousel-control-next" type="button" data-bs-target="#authorsCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true" style="filter: invert(1);"></span>
+                    <span class="visually-hidden"> بعدی </span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="testimonials py-5 bg-light" id="testimonialAccordion">
+        <div class="container">
+            <h2 class="mb-5"> نظرات مشتریان </h2>
+            <div class="accordion" id="testimonialAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                            رضا حسینی
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                        data-bs-parent="#testimonialAccordion">
+                        <div class="accordion-body">
+                            "بهترین خدمات و تجربه خرید. تنوع کتاب‌ها بسیار بالا و ارسال سریع."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            مریم احمدی
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                        data-bs-parent="#testimonialAccordion">
+                        <div class="accordion-body">
+                            "خدمات عالی و پشتیبانی سریع. تجربه خرید بسیار راحت و مطمئن."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            علی رضایی
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                        data-bs-parent="#testimonialAccordion">
+                        <div class="accordion-body">
+                            "من همیشه از این فروشگاه خرید می‌کنم، کتاب‌ها با کیفیت و ارسال به موقع هستند."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="letter newsletter py-5 text-white">
+        <div class="container text-center">
+            <h2 class="mb-3 fw-bold"> عضو باشگاه کتاب شوید ! </h2>
+            <p class="mb-4"> 
+                برای دریافت آخرین تخفیف‌ها و اخبار، ایمیل خود را وارد کنید.
+            </p>
+            <form class="d-flex justify-content-center align-items-center flex-wrap">
+                <div class="input-group input-group-lg rounded overflow-hidden shadow">
+                    <input type="email" class="form-control border-0" placeholder="ایمیل شما" required>
+                    <button class="btn btn-primary" type="submit"> عضویت </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container d-flex justify-content-between">
+            <p>
+                © همه حقوق محفوظ است
+            </p>
+            <div>
+                <a href="#" class="text-white mx-3"> توییتر </a>
+                <a href="#" class="text-white mx-3"> فیسبوک </a>
+                <a href="#" class="text-white mx-3"> اینستاگرام </a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</html>
